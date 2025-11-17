@@ -1,0 +1,28 @@
+.inline-menu {
+  padding: 0;
+  margin: 0;
+}
+
+.inline-menu li {
+  display: inline;
+  margin-right: 20px;
+}
+
+.block-menu {
+  padding: 0;
+  margin: 0;
+}
+
+.block-menu li {
+  display: block;
+  margin-bottom: 10px;
+}
+
+a {
+  color: grey;
+}
+
+a:hover {
+  color: goldenrod;
+}
+
